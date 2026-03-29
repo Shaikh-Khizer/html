@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Professional HTML encoding/decoding tool for the command line.
+HTML encoding/decoding tool for the command line.
 
 Supports:
   - Basic encoding of &, <, >, ", '
