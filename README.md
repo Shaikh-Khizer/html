@@ -24,6 +24,7 @@ A lightweight and powerful CLI utility written in Python for encoding and decodi
 | Option          | Description                                    |
 | --------------- | ---------------------------------------------- |
 | `-e, --encode`  | Encode input (special characters only)         |
+| `-eu, -e --unicode` | Encode in `unicode`                         |
 | `-d, --decode`  | Decode HTML entities (default mode)            |
 | `-s, --smart`   | Smart decode (repeatedly decode until no change) |
 | `-t, --iterations N` | Number of encoding/decoding passes (default: 1) |
